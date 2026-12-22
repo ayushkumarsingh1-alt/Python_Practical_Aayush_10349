@@ -1,5 +1,6 @@
 # Menu-Driven Number Theory & Pattern Suite Data Types, Type Casting, Operators, Loops & Jump Statements.
-
+#Name - Aayush kumar singh
+#Erp - 10349
 
 while True:
     print("\n1. Prime Number")
